@@ -184,7 +184,7 @@ dialog #links .entry{display:grid;gap:6px;font:inherit;color:inherit;min-width:0
 .seqParts h3{font-size:1.69cqw;line-height:1.4;color:var(--ink);font-weight:700}
 .seqParts section:last-child h3{color:#5838BF}
 .seqParts p{font-size:1.535cqw;line-height:1.42;margin-top:.36cqw;letter-spacing:-.026em}
-.slide.seqSlide .foot{top:49.5cqw;line-height:1.44;letter-spacing:-.02em;font-size:1.31cqw;padding-left:1.18em;text-indent:-1.18em}
+.slide.seqSlide .foot{width:42.2cqw;right:auto;top:49.5cqw;line-height:1.44;letter-spacing:-.02em;font-size:1.31cqw;padding-left:1.18em;text-indent:-1.18em}
 button.seqExpand{display:block;position:absolute;left:49.0625cqw;top:6.015625cqw;width:43.75cqw;padding:0;border:0;border-radius:0;cursor:zoom-in;min-height:0}
 button.seqExpand:hover:not(:disabled){background:white}
 .seqPic{width:100%;display:block;height:auto;font-family:inherit;font-weight:450;letter-spacing:-.017em}
@@ -195,11 +195,11 @@ button.seqExpand:hover:not(:disabled){background:white}
 .seqDialog button{position:fixed;top:12px;right:16px;z-index:1}
 body:has(.seqDialog[open]){overflow:hidden}
 @media screen and (max-width:760px) and (orientation:portrait),screen and (max-aspect-ratio:4/5){
- .slide.seqSlide h2{position:static;font-size:clamp(27px,6.2vw,38px);width:auto;line-height:1.26}
- .seqSlide h2 br{display:none}
+ .slide.seqSlide h2{position:static;font-size:clamp(23px,7vw,38px);width:auto;line-height:1.26}
+ 
  .seqSlide .seqLead,.seqSlide .seqParts,.slide.seqSlide .foot,button.seqExpand{position:static;width:100%}
  .seqSlide .seqLead{font-size:16px;line-height:1.58;margin-top:12px}
- button.seqExpand{margin:20px -4vw 26px;width:96vw;max-width:570px;justify-self:center}
+ button.seqExpand{margin:18px 0 26px;position:relative;left:50%;top:auto;transform:translateX(-50%);width:min(108%,570px)}
  .seqPic.seqLarge{display:none}
  .seqPic.seqSmall{display:block}
  .seqSlide .seqParts section{height:auto;padding:14px 0}
@@ -207,6 +207,9 @@ body:has(.seqDialog[open]){overflow:hidden}
  .seqSlide .seqParts p{font-size:16px;margin-top:6px;line-height:1.55}
  .slide.seqSlide .foot{font-size:14px;line-height:1.55;margin-top:12px}
  .seqDialog .seqPic{height:90dvh;max-width:100vw}
+
+ .slide.seqSlide .seqLead,.seqSlide .seqParts p,.slide.seqSlide .foot{text-wrap:pretty}
+ 
 }
 @media print{.seqDialog,.seqDialog[open]{display:none!important}.seqExpand{color-adjust:exact;cursor:default}}
 </style>
